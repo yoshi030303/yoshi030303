@@ -1,16 +1,20 @@
-## Hi there 👋
+## 自己紹介
+早稲田大学 教育学部で地球科学を専攻し、鉱物学の研究室に所属しています。
 
-<!--
-**yoshi030303/yoshi030303** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 作ったもの
+- **ピアノ練習アプリ**<br>
+  弾き語りができるようになりたくて作りました。キーとコードを練習する機能と、音声認識を入れています。
+- **健康管理アプリ（開発中）**<br>
+  AIを使って、食事の記録と活動量を管理するアプリです。
 
-Here are some ideas to get you started:
+## データ分析
+- **アコヤガイ貝殻の結晶解析**<br>
+  3試料、40本以上のX線回折ピークを処理しました。結晶子サイズと格子歪みを求める計算式をExcelで組み、結果を電子顕微鏡の観察と照らし合わせました。
+- 研究や講義の課題で、観測・実験データの読み込み、集計、グラフ作成をPythonで実装しています。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## スキル
+- Python（pandas、NumPy）：2024年から
+- C言語：授業で基礎文法を習得
+
+## その他の活動
+- 食事会企画サークルの幹事長として、平均参加者を4名から10名以上に増やしました。
